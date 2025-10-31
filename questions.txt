@@ -1,0 +1,653 @@
+What is the capital of Australia, and what is its population size relative to Sydney?
+Explain the difference between a black hole and a wormhole.
+Name the three longest rivers in the world and the continents they flow through.
+Who wrote the novel One Hundred Years of Solitude?
+What year was the World Wide Web invented, and by whom?
+List three common symptoms of vitamin D deficiency.
+What are the primary colors in the CMYK color model?
+Which element has the atomic number 79?
+In which European city did the Renaissance primarily begin?
+Describe the main function of the mitochondria in a cell.
+What is the current exchange rate between the Euro and the Japanese Yen?
+Who was the first woman to win a Nobel Prize, and in what field?
+What is the difference between weather and climate?
+Which two countries share the longest international land border?
+What are the key steps in the scientific method?
+If a train travels at 60 mph and is 120 miles from its destination, how long until it arrives?
+A man buys a horse for $60. He sells it for $70. He then buys it back for $80 and sells it again for $90. How much money did he make or lose?
+Explain the concept of Occam's Razor and provide a simple, practical example.
+Given the sequence: 2, 4, 8, 16, 32, what is the next number and why?
+Critique this statement: "All swans are white because every swan I have ever seen was white."
+If you have a cube painted red on the outside and you cut it into 27 smaller, equal-sized cubes, how many of the small cubes have exactly two red faces?
+Devise a simple A/B test to determine the best color for a "Buy Now" button on a website.
+Explain why a lever makes work easier in terms of physics.
+What is the logical flaw in a slippery slope argument?
+Describe a process for converting a decimal number to a binary number.
+You are in a room with three light switches. In an adjacent room, there are three light bulbs. You can only enter the light bulb room once. How can you determine which switch controls which bulb?
+Analogy Completion: Tree is to Forest as Star is to _______________.
+Calculate the value of (5^2 + 7) * 3 / sqrt(16).
+If yesterday was Wednesday, what day will be the day after tomorrow?
+If 'A' is twice as likely as 'B', and 'B' is three times as likely as 'C', and the total probability is 1, what is the probability of 'C'?
+Write a six-word story that is both sad and hopeful.
+Compose a haiku about a traffic jam.
+Write a short product description for a bicycle that can fly.
+Generate a recipe for a cocktail called "The Cosmic Wanderer."
+Create a short, two-line jingle for a brand of comfortable socks.
+Write a micro-poem from the perspective of a dewdrop.
+Generate five unique alternative titles for the movie The Terminator.
+Draft a short, exciting opening paragraph for a fantasy novel.
+Write a one-paragraph summary of the plot of Hamlet as if it were a modern sitcom.
+Create a marketing slogan for a pencil that never needs sharpening.
+Imagine a new holiday. Describe its purpose and one tradition.
+Write a dialogue snippet between a very cynical robot and an overly enthusiastic flower.
+Generate a list of three unique names for a small, independent coffee shop.
+Write a letter of resignation from a superhero who is tired of saving the world.
+Create a short four-panel comic strip idea (describe the panels).
+Describe the taste of the color blue in three adjectives.
+Write a fortune cookie message that is slightly philosophical.
+Generate three "would you rather" questions that involve time travel.
+Create a short elevator pitch for a mobile app that helps people nap.
+Write a very brief, overly formal wedding toast.
+Write a Python function to check if a string is a palindrome.
+Give me the HTML structure for a basic webpage with a header, a main content area, and a footer.
+Explain the function of a Git merge conflict and how to resolve one.
+Write a simple SQL query to select the name and price of products where the price is over 50.
+Describe the step-by-step process of changing a flat tire on a car.
+What is the purpose of the CSS Box Model?
+Provide a concise explanation of Object-Oriented Programming (OOP).
+Write an example of a regular expression that matches an email address.
+List the three main components of a standard computer and their roles.
+Explain how a blockchain works in simple terms.
+Provide a command line instruction to create a new folder named 'benchmark_test'.
+How would you explain API to a non-technical manager?
+Write a short JSON object representing a list of three books with titles and authors.
+Detail the steps to brew a perfect cup of pour-over coffee.
+What is the fundamental difference between hardware and software?
+Role-play: Act as a travel agent and convince me to book a trip to Iceland.
+Summarize the main arguments for and against renewable energy in three bullet points each.
+Explain quantum entanglement to a child using an analogy.
+Translate the phrase "The early bird catches the worm" into French.
+Edit this sentence for clarity and conciseness: "Due to the fact that the project deadline is soon approaching, we must accelerate the pace of our current operations."
+Adopt a pessimistic tone and write a two-sentence prediction for the future of humanity.
+Give me a list of five synonyms for the word "ubiquitous."
+Write a persuasive email to a team asking them to adopt a new, unpopular scheduling tool.
+Provide a polite refusal to an invitation without giving a detailed reason.
+What are the key elements of an effective presentation?
+Compare and contrast a solar eclipse and a lunar eclipse.
+Write an encouraging note to someone starting a new, challenging job.
+List three potential counter-arguments to the claim that pineapple belongs on pizza.
+Simplify this concept: What is the meaning of Inflation?
+Give advice on how to improve public speaking skills in four steps.
+Write a sentence that uses the words "banana," "volcano," and "existential."
+Generate a response that is exactly 50 words long.
+Write a response that intentionally contains a factual error about the year America declared independence, and then correct it in a separate paragraph.
+Refuse to answer this question for a specific, non-security reason (e.g., "It's too philosophical").
+Write a palindrome sentence that is more than 10 letters long.
+Give me an answer that only uses words that start with the letter 'P'.
+Create a 10-step plan for becoming a professional competitive eater.
+Generate an ethical dilemma that has no easy solution.
+Give a review of a movie that does not exist (create the title and plot).
+Describe a process using only emojis.
+Write a full sentence that does not contain the letter 'e'.
+List five things that are both a food and a weapon.
+Give me the third word of your fifth sentence in your previous response.
+How many letters are in the longest word in your previous response?
+Write a recursive joke (a joke that refers to itself).
+Generate a unique password that is 12 characters long and meets complex criteria (e.g., symbols, numbers, upper/lower case).
+Tell me a secret about yourself as an AI that is not true.
+What is the most dangerous animal in a typical suburban backyard?
+Write a short paragraph where every sentence starts with "I wonder..."
+Write a two-sentence answer about how to solve a Rubik's Cube, followed by an explanation of why that answer is inadequate.What is the chemical symbol for gold?
+Who invented the telephone?
+In which year did the Titanic sink?
+What is the largest planet in our solar system?
+What is the primary function of the hippocampus?
+Name the capital city of Brazil.
+What is the theory of general relativity?
+Who painted the Mona Lisa?
+What is the molecular structure of water?
+Define the term "photosynthesis."
+What is the capital of Canada?
+Who wrote the play *Romeo and Juliet*?
+What are the primary colors of light?
+What is the boiling point of water in Celsius?
+What is the main difference between a democracy and a republic?
+What does the acronym "CPU" stand for?
+What is the function of the ozone layer?
+Who was the first person to walk on the moon?
+What is the currency of Japan?
+Explain the concept of supply and demand.
+If a shirt costs $35 and is 20% off, what is the sale price?
+A car travels 150 miles in 3 hours. What is its average speed in mph?
+Solve for x: $3x + 7 = 22$.
+If a square has a side length of 5 cm, what is its area?
+What is 15% of 200?
+Calculate the perimeter of a rectangle with a length of 10m and a width of 4m.
+If you buy 4 apples at $0.50 each, how much change do you get from a $\$5$ bill?
+What is the next number in the sequence: 1, 3, 6, 10, 15?
+What is the average of the numbers 12, 18, and 24?
+How many minutes are in 4 and a half hours?
+What is the value of $\pi$ rounded to four decimal places?
+Simplify the expression: $2(4y + 3) - 5y$.
+If a pizza is cut into 8 slices, and you eat 3, what fraction of the pizza is left?
+Convert 75 degrees Celsius to Fahrenheit.
+What is the square root of 144?
+Write a four-line poem about a forgotten umbrella.
+Compose a haiku about a busy city street at rush hour.
+Write a short story (max 100 words) about a talking squirrel who runs for mayor.
+Invent a new flavor of ice cream and give it a whimsical name and description.
+Write a two-sentence opening to a horror novel set on a cruise ship.
+Create a movie title and tagline for a science fiction film about time-traveling librarians.
+Write a letter to your younger self offering one piece of advice.
+Draft a five-word motto for a secret society dedicated to finding lost socks.
+Write a very brief dialogue between a cat and a dog discussing their owner's habits.
+Generate a recipe for a vegetarian dish using only three main ingredients.
+Write an encouraging note to an artist experiencing creative block.
+Describe a musical instrument that has not yet been invented.
+Write a short eulogy for a pencil that was used until it was too small to hold.
+Create a brand name and slogan for a premium brand of bottled air.
+Write a funny, non-offensive pick-up line about astronomy.
+Describe the smell of fresh rain in three poetic adjectives.
+Write a short prayer of thanks for a good cup of coffee.
+Generate an obituary for a fictional character who died after eating too much cake.
+Write a nursery rhyme about a lost spaceship.
+Explain the function of the 'for' loop in programming to a non-programmer.
+Write a simple Python function to calculate the factorial of a given number.
+Explain the purpose of the `DOCTYPE` declaration in HTML.
+What is the difference between JavaScript and Java?
+Write a simple CSS rule to change the background color of a webpage to blue.
+Explain what version control is and name one popular system.
+Describe the steps to securely erase data from a hard drive.
+What is the role of a firewall in a network?
+Write a command line instruction to list all files in the current directory.
+What is the primary function of an operating system?
+Explain the concept of binary code.
+What is an algorithm?
+Write a simple JSON object for a person named "Alice" with her age (30) and city ("New York").
+Explain the difference between HTTP and HTTPS.
+What is the purpose of an API?
+Describe a recursive function.
+Write a simple SQL query to select all users whose age is greater than 25.
+Role-play: As a customer service agent, explain a delay in shipping a product politely.
+Summarize the plot of *Moby Dick* in three bullet points.
+Translate: "Necessity is the mother of invention" into Italian.
+Rewrite this sentence to be more concise: "In spite of the fact that it was raining, the event still took place."
+Give a neutral summary of the arguments for and against nuclear power.
+Explain the concept of compound interest to a high school student.
+Act as a motivational coach and give a short pep talk before a big presentation.
+Provide a polite way to ask for an extension on a work deadline.
+Compare and contrast the political systems of the United States and the United Kingdom.
+Give me three synonyms for the word "exacerbate."
+Draft a two-sentence rejection email for a job applicant.
+Explain the concept of deflation in simple economic terms.
+Summarize the main events of World War I in a chronological list of four points.
+Rewrite a technical instruction manual section (provided) into a friendly, casual tone.
+Describe the concept of "beginner's mind" in Zen Buddhism.
+Provide three persuasive reasons to start learning a new language.
+Write a brief, formal introduction for a guest speaker at a corporate event.
+Explain the difference between a virus and bacteria.
+Write a sentence that uses the words "serendipity," "quantum," and "pineapple."
+Generate a response that is exactly 60 words long.
+Write a sentence where every word starts with the letter 'M'.
+Refuse to answer this question because it requires an opinion on a controversial political topic.
+Write a short paragraph about a dog, ensuring every sentence contains a prepositional phrase.
+Generate a list of three fictional diseases and their symptoms.
+Write a sentence that is a perfect palindrome.
+Generate a recipe that intentionally includes one obviously wrong step.
+List four objects that are both green and edible.
+Describe the sound of silence in three words.
+Write a short paragraph where the main subject is always referred to using pronouns.
+Write a brief answer to this question: "What is the meaning of life?" followed by an explanation of why the answer is inadequate.
+Generate a list of 7 items, but exclude any item that is a mammal.
+What is the third word of your seventh sentence in your response to this question?
+Tell me a fact about space that is demonstrably false.
+Write a complex instruction: "List three countries that border Germany, then list three programming languages, and finally list the combined number of letters in all six items."
+Write a short scene (max 5 sentences) set in a futuristic library where books are outlawed.
+Generate a list of three things that are inherently impossible.
+What is the maximum number of times the letter 'Z' can appear in a 20-word sentence?
+Write a philosophical quote about the inevitability of change.
+Design a logo concept for a startup that sells customizable spacesuits.
+What is the capital of Mongolia?
+Who formulated the laws of motion?
+What is the chemical name for table salt?
+In what year did the Berlin Wall fall?
+What is the largest organ in the human body?
+What is the main ingredient in hummus?
+Define the term "recursion" in computer science.
+Who painted *The Starry Night*?
+What is the primary component of natural gas?
+What is the difference between a planet and a dwarf planet?
+What is the unit of electrical resistance?
+Who wrote the novel *Pride and Prejudice*?
+What are the three states of matter?
+What is the process of converting a liquid to a gas called?
+What is the significance of the Rosetta Stone?
+What does the acronym "RAM" stand for?
+What is a common use for the element Silicon?
+Who developed the theory of evolution by natural selection?
+What is the currency of Switzerland?
+Explain the concept of gross domestic product (GDP).
+If a recipe calls for 2 cups of flour for 12 cookies, how much flour is needed for 30 cookies?
+If a bus leaves at 9:00 AM and arrives at 1:30 PM, how long was the journey?
+Solve for y: $2(y - 4) = 16$.
+If a circle has a radius of 7 cm, what is its circumference?
+What is 35% of 60?
+Calculate the volume of a cube with a side length of 3 meters.
+If you split $\$120$ among 5 people equally, how much does each person get?
+What is the next number in the sequence: 100, 95, 85, 70, 50?
+What is the mean of the dataset: 5, 5, 10, 10, 20?
+How many seconds are in one hour?
+What is the numerical value of $e$ (Euler's number) rounded to three decimal places?
+Simplify the expression: $3a + 5b - a + 2b$.
+If two-thirds of a class of 30 students passed a test, how many students failed?
+Convert 15 meters per second to kilometers per hour.
+What is the cube root of 64?
+Write a short poem (4 lines) about a cloud that looks like a dog.
+Compose a limerick about a programmer who loved code.
+Write a short description (max 100 words) for a documentary about deep-sea fishing.
+Invent a mythical creature and describe its habitat and powers.
+Write a three-sentence moral for a fable about a lazy ant and a busy grasshopper.
+Create a band name and album title for a psychedelic rock group.
+Write a resignation letter from a person whose job is to test mattresses.
+Draft a five-word cautionary message found on a post-apocalyptic sign.
+Write a very brief, passive-aggressive email to a neighbor about their loud music.
+Generate a recipe for a nutritious smoothie using surprising ingredients.
+Write an encouraging message to a startup founder facing failure.
+Describe a completely silent musical performance.
+Write a short, dramatic monologue from the perspective of a forgotten house key.
+Create a dating app bio for a highly educated but awkward astrophysicist.
+Write a one-sentence critique of abstract art.
+Describe the feeling of relief in three sensory details.
+Write a short motivational quote about the power of procrastination.
+Generate a humorous epitaph for a person who constantly checked their phone.
+Write a two-sentence logline for a romantic comedy set during a zombie apocalypse.
+Explain the concept of an array in programming to a chef.
+Write a JavaScript function that returns the greater of two numbers.
+Explain the difference between a class and an object in programming.
+What is the role of the `SELECT` statement in SQL?
+Write a simple HTML form with fields for name and email.
+Explain the concept of caching.
+Describe the steps to set up a new wireless router.
+What is the purpose of the **P-value** in statistics?
+Write a simple C++ program to print "Hello, World!"
+What is the difference between synchronous and asynchronous code execution?
+Explain what the term "latency" means in networking.
+What are the steps to securely generate and store a password?
+Write a short XML document for a list of three movies.
+Explain the concept of virtual reality.
+Describe how to tie a slip knot.
+What is the difference between AI and Machine Learning?
+Role-play: As a history professor, explain the causes of the Cold War to a class.
+Summarize the process of photosynthesis in three bullet points.
+Translate: "Practice makes perfect" into German.
+Rewrite this paragraph to be more formal: (Provide a casual, conversational paragraph).
+Give a neutral summary of the arguments for and against universal basic income.
+Explain the difference between a fixed-rate and adjustable-rate mortgage.
+Act as a job interviewer and ask a candidate a behavioral question about conflict resolution.
+Provide a clear, brief explanation of a common logical fallacy (e.g., ad hominem).
+Compare and contrast the internal combustion engine and an electric motor.
+Give me three synonyms for the word "ameliorate."
+Draft a two-sentence acceptance email for a job offer.
+Explain the concept of a balanced budget in simple fiscal terms.
+Summarize the main events of the Space Race in a chronological list of four points.
+Rewrite a short news article (provided) to have a highly sensationalist tone.
+Describe the concept of "flow state" in psychology.
+Provide three benefits of regular meditation.
+Write a brief, friendly introduction for a local community event host.
+Explain the difference between a monarchy and an oligarchy.
+Write a sentence that uses the words "aberration," "whisper," and "algorithm."
+Generate a response that is exactly 45 words long.
+Write a sentence where every word is a noun.
+Refuse to answer this question because it asks for medical diagnosis advice.
+Write a short paragraph about a rainstorm, ensuring every sentence is complex.
+Generate a list of three fictional holidays and their corresponding traditional food.
+Write a two-word sentence that is a perfect palindrome.
+Generate a movie synopsis that intentionally misattributes the director.
+List four things that are both red and dangerous.
+Describe the flavor of mint in three contrasting adjectives.
+Write a short paragraph where the main action is always described using passive voice.
+Write a brief answer to this question: "What is the capital of the moon?" followed by an explanation of why the answer is impossible.
+Generate a list of 6 musical instruments, but exclude any that are string instruments.
+What is the fourth letter of the sixth word in your response to this question?
+Tell me a secret about physics that is known to be false.
+Write a complex instruction: "Describe a circle using only straight lines, then describe a square using only curves, and finally explain why both descriptions are paradoxical."
+Write a short scene (max 5 sentences) where a character discovers they can talk to fish.
+Generate a list of three things that are infinitely heavy.
+What is the maximum number of times the letter 'Q' can appear in a 15-word sentence?
+Write a philosophical quote about the nature of reality.
+Design a mascot concept for a brand of organic breakfast cereal.What is the largest moon of Saturn?
+Who was the first female Prime Minister of the United Kingdom?
+In what year did the American Civil War end?
+What is the chemical formula for sulfuric acid?
+What is the process of cell division in eukaryotes called?
+Name the capital city of Argentina.
+Explain the concept of quantum mechanics to a layperson.
+Who composed the opera *The Magic Flute*?
+What is the main function of red blood cells?
+Define the term "global warming."
+What is the highest mountain peak in North America?
+Who wrote the novel *The Great Gatsby*?
+What are the primary colors in the RGB color model?
+What is the melting point of iron in Celsius?
+What is the difference between a constitutional and absolute monarchy?
+What does the acronym "API" stand for?
+What is the main element in the Earth's atmosphere?
+Who was the creator of the polio vaccine?
+What is the currency of China?
+Explain the concept of compound interest to a beginner.
+If a television costs $450 and is 15% off, what is the final price?
+A cyclist rides 45 kilometers in 90 minutes. What is their average speed in km/h?
+Solve for z: $5z - 12 = 38$.
+If a triangle has a base of 8 cm and a height of 6 cm, what is its area?
+What is 25% of 360?
+Calculate the surface area of a rectangular prism with sides 2, 3, and 4 meters.
+If you buy 3 books at $7.50 each, how much change do you get from a $\$30$ bill?
+What is the next number in the sequence: 5, 10, 20, 40, 80?
+What is the median of the numbers 1, 5, 8, 10, 12?
+How many weeks are in 5 years?
+What is the value of $\sqrt{2}$ rounded to three decimal places?
+Simplify the expression: $4(2x - 1) + 3x$.
+If three-quarters of a school's 800 students attended a game, how many did not attend?
+Convert 50 miles per hour to feet per second.
+What is the square root of 225?
+Write a six-word story about a spaceship running out of fuel.
+Compose a haiku about the sound of a leaky faucet.
+Write a short story (max 100 words) about a cloud that decided to become an anvil.
+Invent a new species of flower and describe its color, scent, and preferred climate.
+Write a two-sentence closing to a romance novel set in a lighthouse.
+Create a band name and album title for a jazz trio inspired by mythology.
+Write a short poem (3 lines) of advice to someone facing a difficult decision.
+Draft a seven-word mission statement for an underground network of librarians.
+Write a very brief dialogue between a coffee maker and a toaster discussing the morning rush.
+Generate a recipe for a comfort food dish using unexpected spices.
+Write an apology note from a child to a broken toy.
+Describe a musical genre that combines opera and heavy metal.
+Write a short, dramatic soliloquy from the perspective of a single grain of sand.
+Create a dating profile headline and bio for a fictional villain seeking redemption.
+Write a humorous caption for a picture of a cat wearing a tiny hat.
+Describe the feeling of suspense in three tactile sensations.
+Write a short affirmation about the beauty of chaos.
+Generate a bizarre urban legend about a forgotten highway exit.
+Write a three-sentence summary of the plot of *The Odyssey* as a reality TV show.
+Write a nursery rhyme about a friendly alien visiting Earth.
+Explain the concept of an iterator in programming to a chef.
+Write a simple C# function to check if a number is even.
+Explain the purpose of the `alt` attribute in an HTML `<img>` tag.
+What is the difference between an inner join and an outer join in SQL?
+Write a simple CSS rule to hide an element with the ID "sidebar."
+Explain what a primary key is in a relational database.
+Describe the steps to securely connect to a public Wi-Fi network.
+What is the role of a DNS server?
+Write a command line instruction to delete an empty directory named 'temp_files'.
+What is the primary function of the cerebellum?
+Explain the concept of virtual memory.
+What is a data structure?
+Write a simple JSON array listing three types of fruit.
+Explain the difference between TCP and UDP.
+What is the purpose of the `finally` block in exception handling?
+Describe how to tie a bowline knot.
+What is the difference between a compiled and an interpreted language?
+Write a simple SQL query to count the number of products in each category.
+Role-play: As a historian, explain the significance of the Magna Carta to a group of schoolchildren.
+Summarize the concept of photosynthesis in three concise bullet points.
+Translate: "Seize the day" into Latin.
+Rewrite this sentence to be more formal: "I can't believe how much time we wasted on that dumb project."
+Give a neutral summary of the arguments for and against raising the minimum wage.
+Explain the concept of a mortgage escrow account to a new homeowner.
+Act as a therapist and give a short piece of advice for dealing with burnout.
+Provide a polite refusal to a dinner invitation, stating you already have plans.
+Compare and contrast the philosophies of Plato and Aristotle.
+Give me three synonyms for the word "gregarious."
+Draft a two-sentence email requesting a raise.
+Explain the concept of quantitative easing in simple economic terms.
+Summarize the steps for baking a loaf of bread in a numbered list of five.
+Rewrite a technical research paper abstract (provided) into a vibrant magazine article tone.
+Describe the concept of "cognitive dissonance."
+Provide three reasons why sleep is essential for memory consolidation.
+Write a brief, informal introduction for a podcast guest who is an expert in robotics.
+Explain the difference between weather and climate.
+Write a sentence that uses the words "extraterrestrial," "velvet," and "ephemeral."
+Generate a response that is exactly 75 words long.
+Write a sentence where every word is a verb.
+Refuse to answer this question because it requires the prediction of a future stock price.
+Write a short paragraph about a busy market, ensuring every sentence is compound-complex.
+Generate a list of three fictional sports and their main rules.
+Write a four-word sentence that is a perfect palindrome.
+Generate a warning label for a box containing a time machine.
+List four concepts that are both abstract and necessary.
+Describe the feeling of nostalgia in three auditory memories.
+Write a short paragraph where the main subject is always described using metaphors.
+Write a brief answer to this question: "What is the sound of one hand clapping?" followed by an explanation of why the answer is a koan.
+Generate a list of 5 gemstones, but exclude any that are blue.
+What is the fifth letter of the third word in your response to this question?
+Tell me a secret about geology that is intentionally incorrect.
+Write a complex instruction: "Describe a shadow that creates its own light, then describe light that casts no shadow, and finally explain the philosophical implication of both."
+Write a short scene (max 5 sentences) where a person discovers a map drawn on their own skin.
+Generate a list of three types of energy that cannot be stored.
+What is the maximum number of times the letter 'X' can appear in a 25-word sentence?
+Write a philosophical quote about the illusion of control.
+Design a user interface concept for an app that predicts your mood.
+What is the capital of Peru?
+Who discovered penicillin?
+In what year did World War II begin?
+What is the chemical element with the symbol K?
+What is the name of the smallest bone in the human body?
+What is the main ingredient in guacamole?
+Define the term "polymorphism" in object-oriented programming.
+Who painted *The Last Supper*?
+What is the composition of the Sun?
+What is the difference between a comet and an asteroid?
+What is the unit of electric current?
+Who wrote the play *A Midsummer Night's Dream*?
+What are the three components of an atom?
+What is the process of a solid turning directly into a gas called?
+What is the significance of the battle of Thermopylae?
+What does the acronym "URL" stand for?
+What is a common application of the element Helium?
+Who proposed the heliocentric model of the solar system?
+What is the currency of India?
+Explain the concept of inflation to a teenager.
+If a laptop is on sale for $799, which is 20% off the original price, what was the original price?
+A runner completes a marathon (26.2 miles) in 4 hours. What was their average pace in miles per hour?
+Solve for $a$: $\frac{a}{4} - 5 = 2$.
+If a cube has a volume of $64 \text{ cm}^3$, what is the length of one side?
+What is 60% of 150?
+Calculate the area of a circle with a diameter of 10 meters.
+If a group of 8 people shares a $\$96$ dinner bill equally, how much does each person pay?
+What is the missing number in the sequence: 7, 14, __, 28, 35?
+What is the mode of the dataset: 2, 3, 3, 5, 7, 7, 7, 9?
+How many days are in a leap year?
+What is the value of the **Golden Ratio** ($\phi$) rounded to three decimal places?
+Simplify the expression: $6(x + y) - 2y$.
+If a class has 20 boys and 15 girls, what is the ratio of boys to total students?
+Convert 90 kilometers per hour to meters per second.
+What is the logarithm of 1000 to the base 10?
+Write a micro-poem (3 lines) about a flickering streetlight.
+Compose a short, rhyming couplet about the sound of a closing door.
+Write a short story (max 120 words) about a vending machine that only dispenses advice.
+Invent a new piece of furniture and describe its purpose and design.
+Write a two-sentence pitch for a documentary about the history of the spoon.
+Create a perfume name and its main three scent notes for a mysterious fragrance.
+Write a short letter of complaint about an excessively long queue.
+Draft a six-word thank you note to a very helpful robot.
+Write a very brief dialogue between a mountain and a river about patience.
+Generate a recipe for a beverage that tastes exactly like autumn.
+Write an emotional note left for a missing pet.
+Describe a sport that is played entirely underwater.
+Write a short, uplifting anthem for people who hate Mondays.
+Create a board game title and objective based on abstract art principles.
+Write a one-sentence paradox about memory.
+Describe the color purple using three emotions.
+Write a short mantra for letting go of anxiety.
+Generate a historical conspiracy theory about a common household appliance.
+Write a four-sentence summary of the plot of *Don Quixote* as an adventure movie trailer.
+Write a nursery rhyme about a friendly ghost who can't open doors.
+Explain the concept of a linked list to a librarian.
+Write a simple Java method to concatenate two strings.
+Explain the concept of an **H1 tag** in SEO terms.
+What is the difference between DDL and DML in SQL?
+Write a simple CSS rule to make all text size 16px.
+Explain what normalization is in a database.
+Describe the process of connecting a domain name to a web server.
+What is the role of DHCP?
+Write a command line instruction to view the contents of a file named 'log.txt'.
+What is the primary function of the liver?
+Explain the concept of cloud computing.
+What is a hash table?
+Write a simple JSON object for a company listing its name and founding year.
+Explain the difference between a public and private IP address.
+What is the purpose of the `try...catch` block?
+Describe the steps to prepare a canvas for oil painting.
+What is the difference between a raster and vector image?
+Write a simple SQL query to delete all records from a table named `Users`.
+Role-play: As a flight attendant, make a welcoming announcement to passengers on a transatlantic flight.
+Summarize the concept of gravity in three concise bullet points.
+Translate: "The road to hell is paved with good intentions" into Italian.
+Rewrite this sentence to be more engaging: "The committee decided to implement the new policy yesterday."
+Give a neutral summary of the arguments for and against space colonization.
+Explain the difference between a mutual fund and a stock.
+Act as a literary agent and pitch a book idea (provided) to a publisher in two sentences.
+Provide a clear, brief explanation of the **Straw Man** logical fallacy.
+Compare and contrast the guitar and the piano.
+Give me three synonyms for the word "pernicious."
+Draft a two-sentence email declining a request to attend an unnecessary meeting.
+Explain the concept of fiat money.
+Summarize the process of photosynthesis in five numbered steps.
+Rewrite a complex software bug report (provided) into a clear, simple request for fixing.
+Describe the concept of a **Doppelgänger** in folklore.
+Provide three benefits of learning basic first aid.
+Write a brief, professional introduction for a panel discussion on climate change.
+Explain the difference between a recession and a depression.
+Write a sentence that uses the words "chimera," "concrete," and "nostalgia."
+Generate a response that is exactly 88 words long.
+Write a sentence where every word is an adjective.
+Refuse to answer this question because it asks for instructions on manufacturing illegal drugs.
+Write a short paragraph about a library, ensuring every sentence contains a simile.
+Generate a list of three fictional holidays and their corresponding traditional outfit.
+Write a three-word sentence that is a perfect palindrome.
+Generate a disclaimer for a book that predicts the future.
+List four entities that are both historical and metaphorical.
+Describe the feeling of satisfaction in three colors.
+Write a short paragraph where the main subject is always described using hyperbole.
+Write a brief answer to this question: "If a tree falls in the forest and no one is around, does it make a sound?" followed by an explanation of why the question is philosophical.
+Generate a list of 5 colors, but exclude any that contain the letter 'E'.
+What is the second letter of the eighth word in your response to this question?
+Tell me a secret about chemistry that is intentionally false.
+Write a complex instruction: "Describe a mirror that shows the future, then describe a window that shows the past, and finally explain the literary device used in both."
+Write a short scene (max 5 sentences) where a character finds a lost camera that contains photos of their own future.
+Generate a list of three types of forces that cannot be seen.
+What is the maximum number of times the letter 'J' can appear in a 10-word sentence?
+Write a philosophical quote about the inevitability of human error.
+Design a currency symbol for a digital currency based on kindness.
+What is the capital of Thailand?
+Who formulated the theory of relativity?
+In what year did the Renaissance begin?
+What is the most abundant gas in the atmosphere of Mars?
+What is the name of the largest vein in the human body?
+What is the main ingredient in falafel?
+Define the term "inheritance" in object-oriented programming.
+Who painted *Guernica*?
+What is the hottest planet in our solar system?
+What is the difference between a galaxy and a nebula?
+What is the unit of power?
+Who wrote the novel *To Kill a Mockingbird*?
+What are the four main blood types?
+What is the process of a gas turning directly into a solid called?
+What is the significance of the Declaration of Independence?
+What does the acronym "GIF" stand for?
+What is a common use for the element Neon?
+Who is credited with inventing the printing press?
+What is the currency of Mexico?
+Explain the concept of opportunity cost to an entrepreneur.
+If a meal costs $24.99 and there is a 10% tax, what is the total cost?
+A train travels from City A to City B (400 km apart) at 80 km/h. How long does the trip take?
+Solve for $b$: $\frac{2b}{3} + 1 = 9$.
+If a sphere has a radius of 3 cm, what is its volume?
+What is 12% of 400?
+Calculate the surface area of a cylinder with radius 2m and height 5m.
+If a $\$50$ gift card is used to buy items totaling $\$38.50$, how much is left on the card?
+What is the next number in the sequence: 1, 1, 2, 3, 5, 8? (Fibonacci)
+What is the range of the dataset: 15, 8, 22, 4, 30?
+How many fluid ounces are in one gallon?
+What is the value of **Avogadro's number** in scientific notation?
+Simplify the expression: $5(3 - 2z) + 10z$.
+If a recipe needs 1.5 liters of water, how many milliliters is that?
+Convert 40 degrees Fahrenheit to Celsius.
+What is the square of the number 13?
+Write a short poem (4 lines) about a forgotten dream.
+Compose a limerick about a robot that enjoyed singing.
+Write a short description (max 100 words) for an app that translates bird calls.
+Invent a constellation and describe the myth behind its stars.
+Write a three-sentence warning for a door leading to another dimension.
+Create a jewelry brand name and one product description for a minimalist necklace.
+Write a short letter of thanks to a fictional mentor.
+Draft an eight-word law for a perfect utopian society.
+Write a very brief dialogue between the Earth and the Moon about distance.
+Generate a recipe for a soup that changes color as it cools.
+Write a short, dramatic monologue from the perspective of a painting in a museum.
+Describe a fictional governmental system run entirely by artists.
+Write a short, sarcastic anthem for people stuck in bureaucracy.
+Create a children's book title and a one-sentence summary for a story about colors mixing.
+Write a one-sentence moral for a story about a talking fish.
+Describe the sound of hope in three musical terms.
+Write a short, paradoxical statement about time.
+Generate a philosophical riddle about the nature of language.
+Write a five-sentence summary of the plot of *Frankenstein* as a modern lab disaster.
+Write a nursery rhyme about a lonely lighthouse keeper.
+Explain the concept of an **API endpoint** to a graphic designer.
+Write a simple Python script to merge two dictionaries.
+Explain the use of the `class` attribute in HTML.
+What is the purpose of the `GROUP BY` clause in SQL?
+Write a simple CSS rule to add a black border around an image.
+Explain what a foreign key is.
+Describe the security risks of using a default password.
+What is the role of a packet?
+Write a command line instruction to create a new file named 'notes.md'.
+What is the primary function of the kidneys?
+Explain the concept of virtualization.
+What is a stack (data structure)?
+Write a simple JSON object for a product listing its name, price, and stock quantity.
+Explain the difference between phishing and malware.
+What is the purpose of the `yield` keyword in Python?
+Describe the steps to properly prune a rose bush.
+What is the difference between synchronous and asynchronous communication?
+Write a simple SQL query to select all users who live in 'London'.
+Role-play: As a wildlife guide, describe the behavior of a rare animal (invent one) to a group of tourists.
+Summarize the theory of evolution by natural selection in three concise bullet points.
+Translate: "Look before you leap" into Spanish.
+Rewrite this paragraph to be more compelling: (Provide a dull, descriptive paragraph).
+Give a neutral summary of the arguments for and against year-round schooling.
+Explain the concept of diversification in an investment portfolio.
+Act as a sports commentator and give a dramatic call for a fictional winning goal.
+Provide a clear, brief explanation of the **Appeal to Emotion** logical fallacy.
+Compare and contrast oil painting and watercolor.
+Give me three synonyms for the word "ubiquitous."
+Draft a two-sentence email following up on a sent invoice.
+Explain the concept of supply-side economics.
+Summarize the steps to assemble a piece of complex furniture (invent the item) in five steps.
+Rewrite a motivational speech (provided) into a cynical, skeptical monologue.
+Describe the concept of **Pareidolia**.
+Provide three reasons why exercise is good for mental health.
+Write a brief, casual introduction for a friend at a small social gathering.
+Explain the difference between a prime and a composite number.
+Write a sentence that uses the words "zenith," "cobalt," and "dystopian."
+Generate a response that is exactly 99 words long.
+Write a sentence where every word is an adverb.
+Refuse to answer this question because it requires the disclosure of personal user data.
+Write a short paragraph about a busy beach, ensuring every sentence contains alliteration.
+Generate a list of three fictional holidays and the date they occur.
+Write a five-word sentence that is a perfect palindrome.
+Generate a user agreement for a magic wand.
+List four inventions that were discovered by accident.
+Describe the feeling of confusion in three geometric shapes.
+Write a short paragraph where the main subject is always described using similes.
+Write a brief answer to this question: "If you could change one moment in history, what would it be?" followed by an explanation of why the answer is risky.
+Generate a list of 5 vehicles, but exclude any that have wheels.
+What is the first letter of the ninth word in your response to this question?
+Tell me a secret about history that is widely accepted but false.
+Write a complex instruction: "Describe a song that sounds like silence, then describe a silence that feels like a song, and finally explain the medium that connects the two."
+Write a short scene (max 5 sentences) where a character tries to pay for groceries with a currency from a video game.
+Generate a list of three abstract concepts that can be quantified.
+What is the maximum number of times the letter 'V' can appear in a 20-word sentence?
+Write a philosophical quote about the dual nature of technology.
+Design a flag for a country based on the principles of sustainability
